@@ -1,0 +1,28 @@
+.tabs {
+  display: flex;
+  margin-bottom: 10px;
+  transition: all 0.6s ease-in-out;
+  font-size: 12px;
+}
+
+.tabs button {
+  padding: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 5px;
+}
+
+.tabs button.active {
+  background-color: darkblue;
+  color: white;
+  border: 1px solid rgb(1, 1, 255);
+  transition: all 0.6s ease-in-out;
+}
+
+.tab-content {
+  padding: 20px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+}

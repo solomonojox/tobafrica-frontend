@@ -1,0 +1,46 @@
+/* Container for the loader */
+.alert-loader {
+  width: 280px;
+  height: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Loader bar animation */
+.loader-bar {
+  width: 100%;
+  height: 100%;
+  background-color: #4caf50; /* Green color for the loader */
+  animation: fillLoader 4s ease-in-out forwards;
+   /* Controls the fill effect */
+}
+
+/* Keyframes for the loading animation */
+@keyframes fillLoader {
+  0% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+/* Animation for disappearing after the bar is filled */
+.alert-loader-container {
+  animation: fadeOut 4.5s ease-in-out forwards;
+  /* Delays the fade until after loading */
+}
+
+/* Keyframes for fade-out animation */
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    display: none; /* This hides the loader completely after it fades out */
+  }
+}

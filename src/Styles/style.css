@@ -1,0 +1,24 @@
+.body{
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.3),
+    rgba(1, 48, 255, 0.6),
+    rgba(95, 247, 0, 0.3)
+  ), url(/images/bg1.jpg), rgba(195, 41, 41, 0.2);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+}
+.heroIntro{
+  background: linear-gradient(
+    to right,
+    rgba(255, 0, 0, 0.3),
+    rgba(1, 48, 255, 0.6),
+    rgba(95, 247, 0, 0.3)
+  ), url(/images/bg2.jpg), rgba(10, 24, 128, 0.8);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+}
