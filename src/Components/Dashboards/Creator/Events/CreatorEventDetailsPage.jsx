@@ -155,7 +155,7 @@ const CreatorEventDetailsPage = () => {
       refetch();
       notifySuccess("Event suspended successfully!");
     } catch (error) {
-      console.error("Error suspending event:", error);
+      // console.error("Error suspending event:", error);
       notifyError(error?.response?.data?.msg || "An error occurred while suspending the event.");
     } finally {
       hideOverlay();
