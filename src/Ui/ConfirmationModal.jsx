@@ -14,7 +14,6 @@ const ConfirmationModal = ({
     className = "",
 }) => {
     const [isOpen, setIsOpen] = useState(false);
-    console.log(className)
 
     const handleOpen = () => {
         setIsOpen(true);
