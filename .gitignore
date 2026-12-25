@@ -442,4 +442,9 @@ dist-ssr
 *.sln
 *.sw?
 .codegpt
-config.bat
+
+
+.vscode/*
+.vscode/*
+.vscode/*
+.env
